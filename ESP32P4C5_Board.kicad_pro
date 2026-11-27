@@ -1422,7 +1422,7 @@
         "uuid": "d4a17687-8854-438f-9913-a6ddcff1a679"
       }
     ],
-    "used_designators": "L7,U2",
+    "used_designators": "J4-5,L7,U2",
     "variants": []
   },
   "sheets": [
@@ -1469,6 +1469,10 @@
     [
       "85cff351-52fd-43dc-a419-ab29305f7b0a",
       "Notes"
+    ],
+    [
+      "6d4f6a50-17e0-454e-93cf-1673475653b8",
+      "Ethernet"
     ]
   ],
   "text_variables": {},

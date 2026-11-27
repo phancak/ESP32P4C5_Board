@@ -2332,6 +2332,52 @@
 		)
 	)
 	(sheet
+		(at 31.75 198.12)
+		(size 48.26 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 255 1)
+		)
+		(uuid "6d4f6a50-17e0-454e-93cf-1673475653b8")
+		(property "Sheetname" "Ethernet"
+			(at 31.75 197.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Ethernet.kicad_sch"
+			(at 31.75 221.5646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32P4C5_Board"
+				(path "/d4a17687-8854-438f-9913-a6ddcff1a679"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 132.842 175.514)
 		(size 37.084 10.287)
 		(exclude_from_sim no)

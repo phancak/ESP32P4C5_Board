@@ -4928,6 +4928,16 @@
 		)
 		(uuid "5a4cedc7-48b5-4a4b-956f-174324d30df2")
 	)
+	(text "ETHERNET\nKSZ8863RLL RMII Interface\nTransformerless Ethernet"
+		(exclude_from_sim no)
+		(at 310.642 116.84 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+		(uuid "5ef9fbcc-df7f-400d-8aba-adfbd7100723")
+	)
 	(text "0 JTAG PINS"
 		(exclude_from_sim no)
 		(at 161.036 148.844 0)
@@ -5019,6 +5029,26 @@
 			(justify left top)
 		)
 		(uuid "301d67bf-25a4-4e38-a6bf-1f27a90d5091")
+	)
+	(text_box "ETHERNET\nJST connector will work completely fine at full 100 Mbps (100BASE-TX) speed for short board-to-board runs-provided you follow a few basic physical wiring rules.\nBecause 100BASE-TX only has a fundamental frequency of 31.25 MHz, the tiny physical length of a JST connector (~6-8 mm) does not create enough impedance discontinuity to degrade the signal or force the PHY to drop down to 10 Mbps.\nTo make sure your link stays locked at 100 Mbps without packet loss or EMI issues:\nUse JST-GH (1.25 mm pitch) or JST-SH (1.0 mm pitch): JST-GH is the industry standard for this exact setup (used by Pixhawk/Dronecode for 100 Mbps Ethernet). Its positive locking latch prevents accidental disconnects when handling your modular blocks.\nChoose a 6-pin connector over a 4-pin: Separating the differential pairs with ground pins prevents crosstalk between transmit and receive lines:\nPin 1: TX+\nPin 2: TX-\nPin 3: GND (shielding barrier)\nPin 4: RX+\nPin 5: RX-\nPin 6: GND\nTwist the wire pairs: Gently twist the TX+/TX- wires together and the RX+/RX- wires together in the cable harness (about 1-2 twists per cm) rather than leaving them as flat parallel ribbons.\nKeep cables short: Keep your jumper harnesses under ~30-50 cm and use capacitive coupling (\n0.1\nμ\nF\n0.1μF series capacitors on each line) on your PCBs instead of bulky RJ45 magnetics, since your modules share a common ground.\nAs long as you stick to 100 Mbps (and don't try to push Gigabit 1000BASE-T over it), you will get full wire speed with zero throttling."
+		(exclude_from_sim no)
+		(at 304.8 129.54 0)
+		(size 135.255 73.025)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "33705cd2-a7b9-4fc1-8ca7-bd164d7bbaea")
 	)
 	(text_box "SPEAKER"
 		(exclude_from_sim no)
